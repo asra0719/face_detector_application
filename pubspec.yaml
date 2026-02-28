@@ -1,0 +1,61 @@
+name: face_lock_app
+description: "Face recognition door lock Flutter application"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Face Detection & Recognition
+  google_mlkit_face_detection: ^0.11.0
+  tflite_flutter: ^0.10.4
+  image: ^4.1.7
+
+  # Camera
+  camera: ^0.10.5+9
+
+  # Local Database
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # State Management
+  flutter_riverpod: ^2.5.1
+
+  # Navigation
+  go_router: ^14.2.7
+
+  # Networking
+  http: ^1.2.1
+  mqtt_client: ^10.4.0
+
+  # Security & Auth
+  flutter_secure_storage: ^9.2.2
+  local_auth: ^2.3.0
+
+  # Permissions
+  permission_handler: ^11.3.1
+
+  # UI & Utilities
+  lottie: ^3.1.2
+  animate_do: ^3.3.4
+  shimmer: ^3.0.0
+  cupertino_icons: ^1.0.8
+  intl: ^0.19.0
+  uuid: ^4.4.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/models/
+    - assets/images/
+    - assets/animations/
